@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/yash141106/leetcode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/yash141106/leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/yash141106/leetcode/tree/master/0268-missing-number) |
+| [0326-power-of-three](https://github.com/yash141106/leetcode/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/yash141106/leetcode/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/yash141106/leetcode/tree/master/0509-fibonacci-number) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/yash141106/leetcode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/yash141106/leetcode/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/yash141106/leetcode/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/yash141106/leetcode/tree/master/0509-fibonacci-number) |
 ## Pigeonhole Principle
 |  |
